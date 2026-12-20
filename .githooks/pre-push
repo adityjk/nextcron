@@ -1,0 +1,3 @@
+#!/bin/sh
+# Local gate: no hosted CI for this repo.
+npm run gate || exit 1
